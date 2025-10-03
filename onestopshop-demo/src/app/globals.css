@@ -1,0 +1,102 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Mobile-first styles */
+body {
+  @apply font-sans text-base text-gray-800;
+}
+
+.container {
+  @apply max-w-full px-4 mx-auto;
+}
+
+.grid {
+  @apply grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4;
+}
+
+.product-card {
+  @apply flex flex-col border border-gray-200 rounded overflow-hidden transition duration-200 hover:shadow-lg;
+}
+
+.product-card img {
+  @apply w-full h-48 object-cover;
+}
+
+/* Larger viewports */
+@screen md {
+  .container {
+    @apply max-w-4xl;
+  }
+}
+
+@screen lg {
+  .container {
+    @apply max-w-6xl;
+  }
+}
+
+@screen xl {
+  .container {
+    @apply max-w-7xl;
+  }
+}
+
+:focus-visible {
+  @apply outline-none ring-2 ring-blue-500;
+}
+
+.sr-only {
+  @apply absolute w-px h-px p-0 m--1 overflow-hidden border-0;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+}
+
+/* Mobile-first styles */
+body {
+  @apply font-sans text-base text-gray-800;
+:focus-visible {
+  @apply outline-none ring-2 ring-blue-500;
+}
+
+.sr-only {
+  @apply absolute w-px h-px p-0 m--1 overflow-hidden border-0;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+}
+}
+
+.container {
+  @apply max-w-full px-4 mx-auto;
+}
+
+.grid {
+  @apply grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4;
+}
+
+.product-card {
+  @apply flex flex-col border border-gray-200 rounded overflow-hidden transition duration-200 hover:shadow-lg;
+}
+
+.product-card img {
+  @apply w-full h-48 object-cover;
+}
+
+/* Larger viewports */
+@screen md {
+  .container {
+    @apply max-w-4xl;
+  }
+}
+
+@screen lg {
+  .container {
+    @apply max-w-6xl;
+  }
+}
+
+@screen xl {
+  .container {
+    @apply max-w-7xl;
+  }
+}
